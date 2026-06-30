@@ -1,0 +1,6 @@
+/home/ammar/minecraft-modding-revamped/.agents/worker_r3_handoff.md
+/home/ammar/minecraft-modding-revamped/.github/workflows/build.yml
+/home/ammar/minecraft-modding-revamped/DEV_Rules.md
+/home/ammar/minecraft-modding-revamped/GEMINI.md
+/home/ammar/minecraft-modding-revamped/README.md
+/home/ammar/minecraft-modding-revamped/TEMPLATE_LICENSE.txt

@@ -1,0 +1,367 @@
+{
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/audio-manifest-builder/sound_builder.py": {
+    "mtime": 1782668037.2913723,
+    "ast_hash": "361b5d7eda53fdbdfe61c8f7306fd039",
+    "semantic_hash": "361b5d7eda53fdbdfe61c8f7306fd039"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/git-safe-compiler/compiler.sh": {
+    "mtime": 1782668104.3826149,
+    "ast_hash": "3adc25e53c43693cba04261b6d33ccc3",
+    "semantic_hash": "3adc25e53c43693cba04261b6d33ccc3"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/tools/tool_handlers.py": {
+    "mtime": 1782671643.8276796,
+    "ast_hash": "f550b5a291be33844795a1d0d0e86a3d",
+    "semantic_hash": "f550b5a291be33844795a1d0d0e86a3d"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/tools/tool_schemas.json": {
+    "mtime": 1782668354.3977926,
+    "ast_hash": "afc79b651a413c9eb9a8cdb3f0d3a5e6",
+    "semantic_hash": "afc79b651a413c9eb9a8cdb3f0d3a5e6"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/workflows/newcontent.json": {
+    "mtime": 1782668192.3636217,
+    "ast_hash": "e943c8cc6bff483f00409c3bfe961f3e",
+    "semantic_hash": "e943c8cc6bff483f00409c3bfe961f3e"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/workflows/shipit.json": {
+    "mtime": 1782668203.3424978,
+    "ast_hash": "594af8caf6fd776bfa05bb4c16ade90f",
+    "semantic_hash": "594af8caf6fd776bfa05bb4c16ade90f"
+  },
+  "/home/ammar/minecraft-modding-revamped/.gemini/policies/plans-policy.json": {
+    "mtime": 1782669588.1702778,
+    "ast_hash": "c32a7044f8463be6345a80345d6cca7f",
+    "semantic_hash": "c32a7044f8463be6345a80345d6cca7f"
+  },
+  "/home/ammar/minecraft-modding-revamped/.gemini/settings.json": {
+    "mtime": 1782659518.9779997,
+    "ast_hash": "2dd3e3d14aed78961fd98da08d6bd3b8",
+    "semantic_hash": "2dd3e3d14aed78961fd98da08d6bd3b8"
+  },
+  "/home/ammar/minecraft-modding-revamped/build.gradle": {
+    "mtime": 1782671611.5766962,
+    "ast_hash": "66e5d8a3d55566b04e307a48caea1728",
+    "semantic_hash": "66e5d8a3d55566b04e307a48caea1728"
+  },
+  "/home/ammar/minecraft-modding-revamped/gradlew": {
+    "mtime": 1782016258.0,
+    "ast_hash": "794669d78aef1dd5c7d889ef618b311a",
+    "semantic_hash": "794669d78aef1dd5c7d889ef618b311a"
+  },
+  "/home/ammar/minecraft-modding-revamped/settings.gradle": {
+    "mtime": 1782016258.0,
+    "ast_hash": "58a5df05c6546d7d2671a516793e02e7",
+    "semantic_hash": "58a5df05c6546d7d2671a516793e02e7"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/java/com/example/examplemod/Config.java": {
+    "mtime": 1782016258.0,
+    "ast_hash": "0b543f18a1640789144dbd9980a6183c",
+    "semantic_hash": "0b543f18a1640789144dbd9980a6183c"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/java/com/example/examplemod/ExampleMod.java": {
+    "mtime": 1782668114.4545012,
+    "ast_hash": "e4fa25a2e919c041048c99387f39432f",
+    "semantic_hash": "e4fa25a2e919c041048c99387f39432f"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/java/com/example/examplemod/ExampleModClient.java": {
+    "mtime": 1782016258.0,
+    "ast_hash": "4037e07586ce4821bb3775867fb313a0",
+    "semantic_hash": "4037e07586ce4821bb3775867fb313a0"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/blockstates/example_block.json": {
+    "mtime": 1782671621.1076913,
+    "ast_hash": "c8b9d8418afdbdaef54ef9774e603c2a",
+    "semantic_hash": "c8b9d8418afdbdaef54ef9774e603c2a"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/lang/en_us.json": {
+    "mtime": 1782671615.8256938,
+    "ast_hash": "1690ccf5c2bcc569eed60fd19e7c73a5",
+    "semantic_hash": "1690ccf5c2bcc569eed60fd19e7c73a5"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/block/example_block.json": {
+    "mtime": 1782671622.3496907,
+    "ast_hash": "85602da8579bec53a8c8700a56e9e21c",
+    "semantic_hash": "85602da8579bec53a8c8700a56e9e21c"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/item/example_block.json": {
+    "mtime": 1782671623.7136898,
+    "ast_hash": "ea513c8cf55c4836872053d46ba72600",
+    "semantic_hash": "ea513c8cf55c4836872053d46ba72600"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/item/example_item.json": {
+    "mtime": 1782671626.7256882,
+    "ast_hash": "5233461a3cb68a38664fb7cfb7514fa3",
+    "semantic_hash": "5233461a3cb68a38664fb7cfb7514fa3"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/sounds.json": {
+    "mtime": 1782670505.5221834,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json": {
+    "mtime": 1782671635.4816837,
+    "ast_hash": "5993f04327bd79221794f1ee97b72cb2",
+    "semantic_hash": "5993f04327bd79221794f1ee97b72cb2"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/BRIEFING.md": {
+    "mtime": 1782670780.1856024,
+    "ast_hash": "ce3add3ff44f294d3f42f993f52ad9ac",
+    "semantic_hash": "ce3add3ff44f294d3f42f993f52ad9ac"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/ORIGINAL_REQUEST.md": {
+    "mtime": 1782670382.4919996,
+    "ast_hash": "2cee0eb10520b5ab60ba098dc6bd62ca",
+    "semantic_hash": "2cee0eb10520b5ab60ba098dc6bd62ca"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/agents.md": {
+    "mtime": 1782671654.510674,
+    "ast_hash": "b1be06e5322da23750b79c33c04cf9b4",
+    "semantic_hash": "b1be06e5322da23750b79c33c04cf9b4"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/handoff.md": {
+    "mtime": 1782670781.972623,
+    "ast_hash": "fca31a05fb5d12db71f9a74393908bb4",
+    "semantic_hash": "fca31a05fb5d12db71f9a74393908bb4"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/BRIEFING.md": {
+    "mtime": 1782670660.7842205,
+    "ast_hash": "e1fb03c3f6907efa70a5ba8d1f10b57c",
+    "semantic_hash": "e1fb03c3f6907efa70a5ba8d1f10b57c"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/ORIGINAL_REQUEST.md": {
+    "mtime": 1782670326.516352,
+    "ast_hash": "5161462f5f03bc4290442b890f38a000",
+    "semantic_hash": "5161462f5f03bc4290442b890f38a000"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/context.md": {
+    "mtime": 1782670366.9968204,
+    "ast_hash": "6ea1a3bfb161543694231b6bded93a2b",
+    "semantic_hash": "6ea1a3bfb161543694231b6bded93a2b"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/handoff.md": {
+    "mtime": 1782670667.302296,
+    "ast_hash": "cfec9b4961045f3d164ebfa00ee085f3",
+    "semantic_hash": "cfec9b4961045f3d164ebfa00ee085f3"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/plan.md": {
+    "mtime": 1782670656.4871707,
+    "ast_hash": "986a0d44e015e8094b914e7c78620a91",
+    "semantic_hash": "986a0d44e015e8094b914e7c78620a91"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/orchestrator/progress.md": {
+    "mtime": 1782670653.1871326,
+    "ast_hash": "b87c27cc4c6e5a24c7ef7e2483ba96ed",
+    "semantic_hash": "b87c27cc4c6e5a24c7ef7e2483ba96ed"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/progress.md": {
+    "mtime": 1782670427.878525,
+    "ast_hash": "45f9d2b810701e6517ad671121d25762",
+    "semantic_hash": "45f9d2b810701e6517ad671121d25762"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/audio-manifest-builder/SKILL.md": {
+    "mtime": 1782671638.2076824,
+    "ast_hash": "48e8b340b3bf496f81d1579cac6d2288",
+    "semantic_hash": "48e8b340b3bf496f81d1579cac6d2288"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/content-registration/SKILL.md": {
+    "mtime": 1782671647.3616776,
+    "ast_hash": "ef181d605de0251acdfd0151da74a9c8",
+    "semantic_hash": "ef181d605de0251acdfd0151da74a9c8"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/datagen-orchestration/SKILL.md": {
+    "mtime": 1782671649.4566767,
+    "ast_hash": "8cbc00812e5055ed5cb577bfa6dc490d",
+    "semantic_hash": "8cbc00812e5055ed5cb577bfa6dc490d"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/git-safe-compiler/SKILL.md": {
+    "mtime": 1782671639.4406817,
+    "ast_hash": "5de3aa8eb541f4d6099c87e364ae28b3",
+    "semantic_hash": "5de3aa8eb541f4d6099c87e364ae28b3"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/gradle-management/SKILL.md": {
+    "mtime": 1782666787.3623073,
+    "ast_hash": "56bc57b2aae7be1ff9581b9d1b963fa3",
+    "semantic_hash": "56bc57b2aae7be1ff9581b9d1b963fa3"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/localization-handler/SKILL.md": {
+    "mtime": 1782667678.4949758,
+    "ast_hash": "0f2965f0c780e18c0d1b5fd39b446447",
+    "semantic_hash": "0f2965f0c780e18c0d1b5fd39b446447"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/mixin-scaffolding/SKILL.md": {
+    "mtime": 1782671650.806676,
+    "ast_hash": "f5ec84ac3f0e164c2dae9ee9474e4337",
+    "semantic_hash": "f5ec84ac3f0e164c2dae9ee9474e4337"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/quickplay-runner/SKILL.md": {
+    "mtime": 1782667891.7888992,
+    "ast_hash": "a85bafd95de0999d68e71daeb18f77f1",
+    "semantic_hash": "a85bafd95de0999d68e71daeb18f77f1"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/skills/tag-management/SKILL.md": {
+    "mtime": 1782667878.4689662,
+    "ast_hash": "9fddb205b7b92cb688b23009753553ce",
+    "semantic_hash": "9fddb205b7b92cb688b23009753553ce"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/BRIEFING.md": {
+    "mtime": 1782670761.7183888,
+    "ast_hash": "a44f1e00be23f26f64c2403372c072b1",
+    "semantic_hash": "a44f1e00be23f26f64c2403372c072b1"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/ORIGINAL_REQUEST.md": {
+    "mtime": 1782670681.1944568,
+    "ast_hash": "46b6d81db86c6f09ab77ab815abe4146",
+    "semantic_hash": "46b6d81db86c6f09ab77ab815abe4146"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/handoff.md": {
+    "mtime": 1782670771.8055055,
+    "ast_hash": "3534b3ac542c9dd33b0ca7e5fa38092f",
+    "semantic_hash": "3534b3ac542c9dd33b0ca7e5fa38092f"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/progress.md": {
+    "mtime": 1782670763.2614067,
+    "ast_hash": "2db8093846ca2df0a8a2b72401d23a67",
+    "semantic_hash": "2db8093846ca2df0a8a2b72401d23a67"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/report.md": {
+    "mtime": 1782670768.5484676,
+    "ast_hash": "db5368f34f954e18c81dbf03d1b5de03",
+    "semantic_hash": "db5368f34f954e18c81dbf03d1b5de03"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/audio-manifest-builder/SKILL.md": {
+    "mtime": 1782670747.99823,
+    "ast_hash": "1ef3570dcd0274587ee03e7e6c087324",
+    "semantic_hash": "1ef3570dcd0274587ee03e7e6c087324"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/git-safe-compiler/SKILL.md": {
+    "mtime": 1782670749.4422467,
+    "ast_hash": "2a3aae454f4f63c2c5c72b83feb37115",
+    "semantic_hash": "2a3aae454f4f63c2c5c72b83feb37115"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/gradle-management/SKILL.md": {
+    "mtime": 1782670750.9182637,
+    "ast_hash": "56bc57b2aae7be1ff9581b9d1b963fa3",
+    "semantic_hash": "56bc57b2aae7be1ff9581b9d1b963fa3"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/localization-handler/SKILL.md": {
+    "mtime": 1782670752.4562814,
+    "ast_hash": "0f2965f0c780e18c0d1b5fd39b446447",
+    "semantic_hash": "0f2965f0c780e18c0d1b5fd39b446447"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/quickplay-runner/SKILL.md": {
+    "mtime": 1782670754.0903003,
+    "ast_hash": "a85bafd95de0999d68e71daeb18f77f1",
+    "semantic_hash": "a85bafd95de0999d68e71daeb18f77f1"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/victory_auditor/skills/tag-management/SKILL.md": {
+    "mtime": 1782670755.5083168,
+    "ast_hash": "9fddb205b7b92cb688b23009753553ce",
+    "semantic_hash": "9fddb205b7b92cb688b23009753553ce"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r1_handoff.md": {
+    "mtime": 1782670437.2366333,
+    "ast_hash": "2410157fc339a96a9baff597ea7dcd8e",
+    "semantic_hash": "2410157fc339a96a9baff597ea7dcd8e"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/BRIEFING.md": {
+    "mtime": 1782670552.0989628,
+    "ast_hash": "bd4bd943009d7885b5e1ba34437fc195",
+    "semantic_hash": "bd4bd943009d7885b5e1ba34437fc195"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/ORIGINAL_REQUEST.md": {
+    "mtime": 1782670457.3068657,
+    "ast_hash": "081099d5ad47008067477806674e264c",
+    "semantic_hash": "081099d5ad47008067477806674e264c"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/handoff.md": {
+    "mtime": 1782670561.036066,
+    "ast_hash": "47dc8e9fef072e6dd6ae22406dc6cc4a",
+    "semantic_hash": "47dc8e9fef072e6dd6ae22406dc6cc4a"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/progress.md": {
+    "mtime": 1782670549.884937,
+    "ast_hash": "fefe0175cce4c4a9600f2e97b645d8ca",
+    "semantic_hash": "fefe0175cce4c4a9600f2e97b645d8ca"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/audio-manifest-builder/SKILL.md": {
+    "mtime": 1782670485.3471901,
+    "ast_hash": "1ef3570dcd0274587ee03e7e6c087324",
+    "semantic_hash": "1ef3570dcd0274587ee03e7e6c087324"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/localization-handler/SKILL.md": {
+    "mtime": 1782670484.285178,
+    "ast_hash": "0f2965f0c780e18c0d1b5fd39b446447",
+    "semantic_hash": "0f2965f0c780e18c0d1b5fd39b446447"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/tag-management/SKILL.md": {
+    "mtime": 1782670486.3912022,
+    "ast_hash": "9fddb205b7b92cb688b23009753553ce",
+    "semantic_hash": "9fddb205b7b92cb688b23009753553ce"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r2_handoff.md": {
+    "mtime": 1782670557.6930275,
+    "ast_hash": "457395099aa4ea2aa08be9d5ea3556f7",
+    "semantic_hash": "457395099aa4ea2aa08be9d5ea3556f7"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r3/BRIEFING.md": {
+    "mtime": 1782670579.9602852,
+    "ast_hash": "1984963c610844ce0b40124e670ee42d",
+    "semantic_hash": "1984963c610844ce0b40124e670ee42d"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r3/ORIGINAL_REQUEST.md": {
+    "mtime": 1782670577.3782551,
+    "ast_hash": "94ae4ce174576f857e2d3bc02e062d06",
+    "semantic_hash": "94ae4ce174576f857e2d3bc02e062d06"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r3/handoff.md": {
+    "mtime": 1782670645.533044,
+    "ast_hash": "563ac33b909081151772aa22cc774981",
+    "semantic_hash": "563ac33b909081151772aa22cc774981"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r3/progress.md": {
+    "mtime": 1782670637.40995,
+    "ast_hash": "592fff39970f89eb931aac494dcd4e2a",
+    "semantic_hash": "592fff39970f89eb931aac494dcd4e2a"
+  },
+  "/home/ammar/minecraft-modding-revamped/.agents/worker_r3_handoff.md": {
+    "mtime": 1782670642.60201,
+    "ast_hash": "13e65e49d4469d2d86713c98ef230ae5",
+    "semantic_hash": "13e65e49d4469d2d86713c98ef230ae5"
+  },
+  "/home/ammar/minecraft-modding-revamped/.github/workflows/build.yml": {
+    "mtime": 1782016258.0,
+    "ast_hash": "142ab80a9a37be40759fd16f9bcbb989",
+    "semantic_hash": "142ab80a9a37be40759fd16f9bcbb989"
+  },
+  "/home/ammar/minecraft-modding-revamped/DEV_Rules.md": {
+    "mtime": 1782669264.4272106,
+    "ast_hash": "58ca7cb61854d31bd5b0783d37536d99",
+    "semantic_hash": "58ca7cb61854d31bd5b0783d37536d99"
+  },
+  "/home/ammar/minecraft-modding-revamped/GEMINI.md": {
+    "mtime": 1782659523.6949923,
+    "ast_hash": "8d20fc16318b6ecc39456ee7ab3e5c04",
+    "semantic_hash": "8d20fc16318b6ecc39456ee7ab3e5c04"
+  },
+  "/home/ammar/minecraft-modding-revamped/README.md": {
+    "mtime": 1782016258.0,
+    "ast_hash": "6908d14d04775a3ccbc834f66671c1f7",
+    "semantic_hash": "6908d14d04775a3ccbc834f66671c1f7"
+  },
+  "/home/ammar/minecraft-modding-revamped/TEMPLATE_LICENSE.txt": {
+    "mtime": 1782016258.0,
+    "ast_hash": "9819175a8d1ffdb77c9c49cb11c2764f",
+    "semantic_hash": "9819175a8d1ffdb77c9c49cb11c2764f"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/textures/block/example_block.png": {
+    "mtime": 1782671632.2507558,
+    "ast_hash": "b199352adc4cca1603ad3e47767353f2",
+    "semantic_hash": "b199352adc4cca1603ad3e47767353f2"
+  },
+  "/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/textures/item/example_item.png": {
+    "mtime": 1782671632.250868,
+    "ast_hash": "b199352adc4cca1603ad3e47767353f2",
+    "semantic_hash": "b199352adc4cca1603ad3e47767353f2"
+  }
+}

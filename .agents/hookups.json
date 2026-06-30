@@ -1,0 +1,37 @@
+{
+  "hookups": [
+    {
+      "id": "mage_guild_rep",
+      "target_file": "src/main/java/com/example/examplemod/block/entity/TownHallBlockEntity.java",
+      "anchor": "// HOOKUP: mage_guild_rep",
+      "stub_behavior": "returns true",
+      "required_system": "faction_reputation",
+      "status": "pending"
+    },
+    {
+      "id": "boss_reactor_cleared",
+      "target_file": "src/main/java/com/example/examplemod/block/entity/TownHallBlockEntity.java",
+      "anchor": "// HOOKUP: boss_reactor_cleared",
+      "stub_behavior": "returns true",
+      "required_system": "boss_progression_flags",
+      "status": "pending"
+    },
+    {
+      "id": "infrastructure_building_audit",
+      "target_file": "src/main/java/com/example/examplemod/block/entity/TownHallBlockEntity.java",
+      "anchor": "// HOOKUP: infrastructure_building_audit",
+      "stub_behavior": "returns true",
+      "required_system": "colony_cache",
+      "status": "pending"
+    },
+    {
+      "id": "citizen_housing_logic",
+      "target_file": "src/main/java/com/example/examplemod/features/colony/CitizenEntity.java",
+      "anchor": "// HOOKUP: citizen_housing_logic",
+      "stub_behavior": "empty check in night routine",
+      "required_system": "housing_bed_registry",
+      "status": "pending"
+    }
+  ]
+}
+

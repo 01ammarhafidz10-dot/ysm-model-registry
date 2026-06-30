@@ -1,0 +1,1 @@
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/textures/item/example_item.png

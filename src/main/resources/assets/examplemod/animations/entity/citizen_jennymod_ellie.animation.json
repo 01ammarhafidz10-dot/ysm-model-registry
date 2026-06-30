@@ -1,0 +1,185 @@
+{
+  "format_version": "0.0",
+  "animations": {
+    "idle": {
+      "loop": true,
+      "animation_length": 9.54167,
+      "bones": {
+        "UpBody": {
+          "position": [
+            0,
+            "0.0",
+            0
+          ]
+        },
+        "Head": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "hair2": {
+          "rotation": [
+            0,
+            0,
+            "0.0"
+          ]
+        }
+      }
+    },
+    "walk": {
+      "loop": true,
+      "animation_length": 2.83333,
+      "bones": {
+        "UpBody": {
+          "rotation": [
+            "query.ground_speed",
+            0,
+            0
+          ]
+        },
+        "Torso": {
+          "rotation": [
+            0,
+            "0.0",
+            "0.0"
+          ]
+        },
+        "tits": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "Head": {
+          "rotation": [
+            "-query.ground_speed",
+            0,
+            0
+          ]
+        },
+        "RightArm": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "LeftArm": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "LeftLeg": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "RightLeg": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "AllBody": {
+          "position": [
+            0,
+            "0.0",
+            0
+          ]
+        },
+        "Legs": {
+          "rotation": [
+            0,
+            0,
+            "0.0"
+          ]
+        }
+      }
+    },
+    "run": {
+      "loop": true,
+      "animation_length": 0.59,
+      "bones": {
+        "UpBody": {
+          "rotation": [
+            "query.ground_speed*2",
+            0,
+            0
+          ]
+        },
+        "Torso": {
+          "rotation": [
+            0,
+            "0.0",
+            "0.0"
+          ]
+        },
+        "tits": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "Head": {
+          "rotation": [
+            "-query.ground_speed*2",
+            0,
+            0
+          ]
+        },
+        "RightArm": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "LeftArm": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "LeftLeg": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "RightLeg": {
+          "rotation": [
+            "0.0",
+            0,
+            0
+          ]
+        },
+        "AllBody": {
+          "position": [
+            0,
+            "0.0",
+            0
+          ]
+        },
+        "Legs": {
+          "rotation": [
+            0,
+            0,
+            "0.0"
+          ]
+        }
+      }
+    }
+  },
+  "geckolib_format_version": 2
+}

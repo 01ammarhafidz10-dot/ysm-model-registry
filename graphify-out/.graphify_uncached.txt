@@ -1,0 +1,11 @@
+/home/ammar/minecraft-modding-revamped/gradlew
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/blockstates/example_block.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/lang/en_us.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/block/example_block.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/item/example_block.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/models/item/example_item.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/assets/examplemod/sounds.json
+/home/ammar/minecraft-modding-revamped/src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json
+/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/audio-manifest-builder/SKILL.md
+/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/localization-handler/SKILL.md
+/home/ammar/minecraft-modding-revamped/.agents/worker_r2/skills/tag-management/SKILL.md

@@ -1,0 +1,12 @@
+{
+  "allow": [
+    {
+      "action": "read_file",
+      "target": "/home/ammar/minecraft-modding-revamped/.gemini/plans/*"
+    },
+    {
+      "action": "write_file",
+      "target": "/home/ammar/minecraft-modding-revamped/.gemini/plans/*"
+    }
+  ]
+}

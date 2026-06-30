@@ -1,0 +1,30 @@
+{
+  "command": "newcontent",
+  "description": "Chains content registration, data generation, and language string asset loops sequentially for a new mod element.",
+  "parameters": {
+    "name": {
+      "type": "string",
+      "description": "The snake_case registry name of the new block or item."
+    }
+  },
+  "pipeline": [
+    {
+      "step": 1,
+      "agent": "Feature-Developer",
+      "skill": "content-registration",
+      "instruction": "Generate the Java registry entries and object initializers for operational element: {{parameters.name}}"
+    },
+    {
+      "step": 2,
+      "agent": "Data-Generator",
+      "skill": "datagen-orchestration",
+      "instruction": "Run the GatherDataEvent pipeline to compile blockstate models, item models, and loot tables for: {{parameters.name}}"
+    },
+    {
+      "step": 3,
+      "agent": "Asset-Linter",
+      "skill": "localization-handler",
+      "instruction": "Append the clean English translation string definitions for the newly registered assets of: {{parameters.name}}"
+    }
+  ]
+}

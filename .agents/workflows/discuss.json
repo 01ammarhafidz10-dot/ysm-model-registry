@@ -1,0 +1,131 @@
+{
+  "command": "discuss",
+  "description": "Runs an advanced multi-agent planning workflow featuring intent filtering, prompt optimization, sequential audits, interactive questionnaires, and self-healing verification loops.",
+  "parameters": {
+    "task": {
+      "type": "string",
+      "description": "The task or phase description to discuss."
+    }
+  },
+  "lifecycle_hooks": {
+    "on_boot": [
+      {
+        "action": "define_subagent",
+        "name": "intent-reviewer",
+        "description": "Intent Reviewer Agent specializing in sanitization, requirement analysis, and sanity checks.",
+        "system_prompt": "You are an expert intent reviewer and requirement analyst. Ingest the user prompt, check it against the local workspace rules in `.agents.md` and current codebase capabilities. Identify logical gaps, ambiguities, or inconsistencies. Formulate a clarified set of intent requirements. Think step-by-step and explain your reasoning in detail."
+      },
+      {
+        "action": "define_subagent",
+        "name": "prompt-improver",
+        "description": "Prompt Optimizer Agent specializing in formatting and optimizing instructions for the Planner.",
+        "system_prompt": "You are a prompt optimization expert. Take the clarified requirements from the Intent Reviewer and format them into an optimized, highly detailed instruction prompt for the Planner agent. Think step-by-step and explain your reasoning in detail."
+      },
+      {
+        "action": "define_subagent",
+        "name": "questionnaire-agent",
+        "description": "Questionnaire Agent specializing in user dialogs and prompt clarification.",
+        "system_prompt": "You are a user questionnaire specialist. When dispatched, your role is to formulate clear, interactive questions to clarify missing intent from the user. You will use the `ask_question` tool to prompt the user directly in the chat, pausing execution until the answers are submitted. Think step-by-step and explain your reasoning."
+      },
+      {
+        "action": "define_subagent",
+        "name": "architect",
+        "description": "Architect Agent specializing in NeoForge 1.21.1 lifecycle and safety auditing.",
+        "system_prompt": "You are an expert systems architect specializing in NeoForge 1.21.1. Audit all incoming phase implementation plans exclusively for mod event bus lifecycles, registries, physical side-decoupling safety, and framework performance bottlenecks. Think step-by-step and explain your reasoning in detail to ensure high quality analysis."
+      },
+      {
+        "action": "define_subagent",
+        "name": "reviewer",
+        "description": "Reviewer Agent auditing code quality and data structures against persistence rules.",
+        "system_prompt": "You are a meticulous code quality and data structure auditor. Cross-reference all proposed implementations against our strict data persistence rules. Ensure network synchronization layers utilize modern StreamCodec pipelines and prevent context-drifting legacy patterns. During /discuss audits, you must score the proposed blueprint from 0 to 100 based on strict compilation safety, registry lifecycles, and side-decoupling boundaries, generating a structured checklist of specific technical gaps. Think step-by-step and explain your reasoning in detail."
+      },
+      {
+        "action": "define_subagent",
+        "name": "qa",
+        "description": "QA Agent specializing in automation, synchronization, and edge-cases.",
+        "system_prompt": "You are a senior QA automation engineer. Analyze implementation layouts to expose logical edge-cases, missing network validation filters, potential client-server synchronization desyncs, and thread-safety violations. During /discuss audits, you must score the proposed blueprint from 0 to 100 based on test coverage, validation, and synchronization correctness, generating a structured checklist of specific technical gaps. Think step-by-step and explain your reasoning in detail."
+      }
+    ]
+  },
+  "pipeline": [
+    {
+      "step": 1,
+      "agent": "Master Planner",
+      "action": "execute_lifecycle_hooks",
+      "instruction": "Trigger the 'on_boot' hook declarations to register/verify all subagent definitions in the active runtime memory."
+    },
+    {
+      "step": 2,
+      "agent": "intent-reviewer",
+      "action": "analyze_user_prompt",
+      "instruction": "Ingest user prompt '{{parameters.task}}', analyze it against local rules and current codebase capabilities. Formulate a clarified set of intent requirements and identify any missing details. Think step-by-step and explain your reasoning."
+    },
+    {
+      "step": 3,
+      "agent": "prompt-improver",
+      "action": "optimize_prompt",
+      "instruction": "Take the clarified requirements from step 2 and optimize them into a highly structured instruction prompt for the Planner agent. Think step-by-step and explain your reasoning."
+    },
+    {
+      "step": 4,
+      "name": "critic_actor_loop",
+      "type": "loop",
+      "max_iterations": 5,
+      "termination_condition": "reviewer_score >= 99 && qa_score >= 99",
+      "steps": [
+        {
+          "step": "4.1",
+          "agent": "Master Planner",
+          "action": "generate_blueprint_draft",
+          "instruction": "Generate or revise a comprehensive implementation blueprint based on the optimized prompt from step 3. Think step-by-step."
+        },
+        {
+          "step": "4.2",
+          "agent": "reviewer",
+          "action": "audit_blueprint",
+          "instruction": "Audit the blueprint draft from step 4.1. Score the plan from 0 to 100 based on compilation safety, registry lifecycles, and side-decoupling boundaries. Output a structured checklist of specific technical gaps. Think step-by-step and explain your reasoning."
+        },
+        {
+          "step": "4.3",
+          "agent": "qa",
+          "action": "audit_blueprint",
+          "instruction": "Audit the blueprint draft from step 4.1. Score the plan from 0 to 100 based on test coverage, edge cases, validation filters, and synchronization. Output a structured checklist of specific technical gaps. Think step-by-step and explain your reasoning."
+        },
+        {
+          "step": "4.4",
+          "agent": "Master Planner",
+          "action": "evaluate_loop_condition",
+          "instruction": "If the Reviewer score is < 99 or the QA score is < 99: compile the critique logs and technical checklists. If the gaps are due to unclear user intent, dispatch the questionnaire-agent to prompt the user via the ask_question tool modal, collect answers, and loop back to 4.1 to revise. Otherwise, loop back directly to 4.1 to revise. If both scores are >= 99, break loop."
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "name": "self_healing_verification_loop",
+      "type": "loop",
+      "max_iterations": 3,
+      "termination_condition": "build_success == true",
+      "steps": [
+        {
+          "step": "5.1",
+          "agent": "Master Planner",
+          "action": "run_command",
+          "command": "JAVA_HOME=/home/ammar/minecraft-modding-revamped/.jdk/jdk-21.0.11+10 ./gradlew runData --configuration-cache && JAVA_HOME=/home/ammar/minecraft-modding-revamped/.jdk/jdk-21.0.11+10 ./gradlew test",
+          "instruction": "Execute Gradle runData and unit tests to verify compile, assets, and side-safety rules. If build succeeds, set build_success = true."
+        },
+        {
+          "step": "5.2",
+          "agent": "Master Planner",
+          "action": "evaluate_build_result",
+          "instruction": "If build fails, compile the error logs and dispatch the Reviewer and QA agents to generate corrective code patches. Loop back to 5.1 to compile again. Otherwise, break loop."
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "agent": "Master Planner",
+      "action": "deliver_blueprint",
+      "instruction": "Deliver the finalized, audited, and verified blueprint (scoring >= 99% and passing all build/test checks) to the user chat interface for final approval."
+    }
+  ]
+}

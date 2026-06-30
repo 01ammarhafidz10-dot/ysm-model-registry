@@ -1,0 +1,34 @@
+[
+  {
+    "name": "search_parchment_mappings",
+    "description": "Queries an external or local database service to resolve official deobfuscated method parameter names and parameter maps for modern Minecraft 1.21.1 classes.",
+    "parameters": {
+      "type": "OBJECT",
+      "properties": {
+        "class_name": {
+          "type": "STRING",
+          "description": "The target or obfuscated intermediate class path (e.g., net.minecraft.world.level.block.Block)."
+        },
+        "method_keyword": {
+          "type": "STRING",
+          "description": "A structural keyword inside the target method signature to filter mapped rows."
+        }
+      },
+      "required": ["class_name"]
+    }
+  },
+  {
+    "name": "fetch_modrinth_dependency",
+    "description": "Queries the active Modrinth web API to dynamically fetch the production-ready Gradle dependency coordinate string for a specified mod project ID matching Minecraft 1.21.1 and NeoForge.",
+    "parameters": {
+      "type": "OBJECT",
+      "properties": {
+        "mod_id": {
+          "type": "STRING",
+          "description": "The unique slug or project identifier of the target mod on Modrinth (e.g., 'cloth-config')."
+        }
+      },
+      "required": ["mod_id"]
+    }
+  }
+]

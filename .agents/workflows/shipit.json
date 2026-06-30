@@ -1,0 +1,18 @@
+{
+  "command": "shipit",
+  "description": "Runs full environment testing by compiling the workspace locally and initiating quickplay verification loops.",
+  "pipeline": [
+    {
+      "step": 1,
+      "agent": "QA-Compiler",
+      "skill": "git-safe-compiler",
+      "instruction": "Execute local verification compilation using the local portable JDK hook. Halt the entire pipeline immediately if compilation fails."
+    },
+    {
+      "step": 2,
+      "agent": "Runtime-Tester",
+      "skill": "quickplay-runner",
+      "instruction": "Launch the rapid-boot NeoForge game client using the DevPlayer auto-login profiles and verify zero crash entries are written to debug logs."
+    }
+  ]
+}
